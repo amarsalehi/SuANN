@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "suann"
+version = "1.0.0"
+description = "Data-driven simulator for magnetic microrobot navigation and control: a neural motion model trained on real actuation data, a Gymnasium environment, A* planning and a desktop GUI."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [
+  { name = "Amar Salehi" },
+  { name = "Bairong Zhu" },
+  { name = "Haoyu Liu" },
+  { name = "Tingting Yu" },
+]
+keywords = ["microrobotics", "magnetic microrobot", "reinforcement learning", "gymnasium",
+            "surrogate model", "simulation", "path planning"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "numpy>=1.21",
+  "torch>=1.13",
+  "gymnasium>=0.29",
+]
+
+[project.optional-dependencies]
+gui = ["PyQt5>=5.15"]
+rl = ["stable-baselines3>=2.3", "sb3-contrib>=2.3"]
+dev = ["pytest>=7"]
+all = ["PyQt5>=5.15", "stable-baselines3>=2.3", "sb3-contrib>=2.3", "pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/amarsalehi/SuANN"
+Paper = "https://doi.org/10.1002/aisy.202501053"
+
+[project.scripts]
+suann-gui = "suann.gui:main"
+
+[tool.setuptools]
+packages = ["suann", "suann.models"]
+
+[tool.setuptools.package-data]
+"suann.models" = ["*.ckpt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

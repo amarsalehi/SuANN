@@ -1,0 +1,14 @@
+# Core (simulator engine + Gymnasium environment)
+numpy>=1.21
+torch>=1.13          # CPU build is enough: pip install torch --index-url https://download.pytorch.org/whl/cpu
+gymnasium>=0.29
+
+# GUI
+PyQt5>=5.15
+
+# RL examples
+stable-baselines3>=2.3
+sb3-contrib>=2.3
+
+# Tests
+pytest>=7

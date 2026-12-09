@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use SuANN in your research, please cite the article below."
+title: "SuANN: a data-driven simulator for magnetic microrobot navigation and control"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/amarsalehi/SuANN"
+keywords:
+  - microrobotics
+  - magnetic microrobot
+  - deep reinforcement learning
+  - surrogate model
+  - path planning
+authors:
+  - family-names: Salehi
+    given-names: Amar
+    affiliation: "Shien-Ming Wu School of Intelligent Engineering, South China University of Technology"
+  - family-names: Zhu
+    given-names: Bairong
+    affiliation: "Shien-Ming Wu School of Intelligent Engineering, South China University of Technology"
+  - family-names: Liu
+    given-names: Haoyu
+    affiliation: "Shien-Ming Wu School of Intelligent Engineering, South China University of Technology"
+  - family-names: Yu
+    given-names: Tingting
+    affiliation: "Shien-Ming Wu School of Intelligent Engineering, South China University of Technology"
+preferred-citation:
+  type: article
+  title: "Adaptive Autonomy in Microrobot Motion Control via Deep Reinforcement Learning and Path Planning Synergy"
+  authors:
+    - family-names: Salehi
+      given-names: Amar
+    - family-names: Zhu
+      given-names: Bairong
+    - family-names: Liu
+      given-names: Haoyu
+    - family-names: Yu
+      given-names: Tingting
+  journal: "Advanced Intelligent Systems"
+  year: 2026
+  pages: "e202501053"
+  doi: "10.1002/aisy.202501053"
+  url: "https://doi.org/10.1002/aisy.202501053"
