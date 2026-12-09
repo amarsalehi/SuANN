@@ -202,11 +202,6 @@ button uses [`CITATION.cff`](CITATION.cff).
 
 ## License and acknowledgements
 
-Released under the [MIT License](LICENSE). Developed at the Shien-Ming Wu
-School of Intelligent Engineering, South China University of Technology. The
-underlying research was funded by the National Natural Science Foundation of
-China (52405474), the Fundamental Research Funds for the Central Universities
-(2024ZYGXZR076) and the Guangdong Regional Joint Youth Foundation
-(2022A1515110906).
+Released under the [MIT License](LICENSE). 
 
 Questions and bug reports: please open an [issue](https://github.com/amarsalehi/SuANN/issues).
